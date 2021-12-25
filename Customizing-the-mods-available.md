@@ -1,4 +1,6 @@
-Modpack Frenzy has a lot of mods. And maybe you don't like some of those. Would you like to remove them? Here's how to do it!
+WARNING: This isn't the correct way to do it after update v2.3. When the update drops, the wiki will be updated. 
+
+## Modpack Frenzy has a lot of mods. And maybe you don't like some of those. Would you like to remove them? Here's how to do it!
 
 ## 1. Choose what mods you don't want to see.
 
